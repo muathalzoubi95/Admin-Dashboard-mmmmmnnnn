@@ -4,7 +4,7 @@ import { getFirestore } from "firebase/firestore";
 import { getDatabase } from "firebase/database";
 
 const firebaseConfig = {
-  ,
+  apiKey: "AIzaSyBGfoHtZINGY6YQFdpPhfCY4W4Xpfxrxh8",
   authDomain: "qa-lioha-l.firebaseapp.com",
   databaseURL: "https://qa-lioha-l-default-rtdb.firebaseio.com",
   projectId: "qa-lioha-l",
