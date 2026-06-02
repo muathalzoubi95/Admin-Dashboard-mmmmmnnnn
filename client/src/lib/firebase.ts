@@ -4,12 +4,14 @@ import { getFirestore } from "firebase/firestore";
 import { getDatabase } from "firebase/database";
 
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY || "demo-api-key",
-  authDomain: `${import.meta.env.VITE_FIREBASE_PROJECT_ID || "demo-project"}.firebaseapp.com`,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID || "demo-project",
-  storageBucket: `${import.meta.env.VITE_FIREBASE_PROJECT_ID || "demo-project"}.firebasestorage.app`,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID || "demo-app-id",
-  databaseURL: `https://${import.meta.env.VITE_FIREBASE_PROJECT_ID || "demo-project"}-default-rtdb.firebaseio.com/`,
+  ,
+  authDomain: "qa-lioha-l.firebaseapp.com",
+  databaseURL: "https://qa-lioha-l-default-rtdb.firebaseio.com",
+  projectId: "qa-lioha-l",
+  storageBucket: "qa-lioha-l.firebasestorage.app",
+  messagingSenderId: "358325100608",
+  appId: "1:358325100608:web:15d0a4a121c39a27dd7fa5",
+  measurementId: "G-D9LYMHWKSH"
 };
 
 const app = initializeApp(firebaseConfig);
